@@ -66,9 +66,9 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hlossen116&theme=tokyonight" alt="Profile Details" />
   <br />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hlossen116&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hlossen116&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hlossen116&theme=tokyonight" alt="Top Languages" />
   <br />
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Hlossen116&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Hlossen116&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
